@@ -696,3 +696,25 @@ INFO: [2026-11-30T14:10:58.780835774] Синхронизировано стат�
 INFO: [2026-11-30T14:11:03.787886241] Синхронизировано статей: 1
 нояб. 30, 2026 2:11:06 PM com.services.LoggerConfig info
 INFO: Остановка приложения, закрытие соединений...
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: [2026-12-10T19:03:48.719646717] Новых данных не получено.
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: [2026-12-10T19:03:48.772799842] Синхронизировано статей: 1
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: [2026-12-10T19:03:48.839039530] Синхронизировано статей: 1
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: [2026-12-10T19:03:48.881489738] Синхронизировано статей: 1
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: [2026-12-10T19:03:48.925270519] Синхронизировано статей: 1
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: [2026-12-10T19:03:48.940626249] Новых данных не получено.
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+дек. 10, 2026 7:03:48 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
