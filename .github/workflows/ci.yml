@@ -19,18 +19,14 @@ jobs:
           java-version: '25'
           cache: 'maven'
 
-      - name: Run tests and coverage
-        run: |
-          mvn -B -f parse_lib/pom.xml -DfailIfNoTests=true clean test jacoco:report jacoco:check
-          echo "=== Files in parse_lib/target ==="
-          find parse_lib/target -maxdepth 4 2>/dev/null || true
+      - name: Run tests and check coverage
+        run: mvn -B -f parse_lib/pom.xml -DfailIfNoTests=true clean verify
 
       - name: Print JaCoCo coverage to console
         if: always()
         run: |
-          CSV=$(find . -name "jacoco.csv" -print -quit)
-          if [ -n "$CSV" ]; then
-            echo "Reading: $CSV"
+          CSV="parse_lib/target/site/jacoco/jacoco.csv"
+          if [ -f "$CSV" ]; then
             awk -F',' '
             NR > 1 {
               inst_cov += $5; inst_tot += $4 + $5;
@@ -46,6 +42,6 @@ jobs:
               printf "Methods:      %.2f%% (%d/%d)\n", (meth_tot ? 100*meth_cov/meth_tot : 0), meth_cov, meth_tot;
             }' "$CSV"
           else
-            echo "Still no jacoco.csv. Listing all files in workspace:"
-            find . -maxdepth 4 -not -path '*/.*'
+            echo "jacoco.csv not found"
+            find parse_lib/target -maxdepth 4 2>/dev/null || true
           fi
