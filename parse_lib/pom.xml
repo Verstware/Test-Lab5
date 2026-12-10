@@ -27,7 +27,7 @@
                 <version>3.5.2</version>
                 <configuration>
                     <argLine>
-                        @{jacoco.argLine}
+                        @{jacocoArgLine}
                         -XX:+EnableDynamicAgentLoading
                         -Djdk.instrument.traceUsage
                         -javaagent:${settings.localRepository}/net/bytebuddy/byte-buddy-agent/${bytebuddy.version}/byte-buddy-agent-${bytebuddy.version}.jar
