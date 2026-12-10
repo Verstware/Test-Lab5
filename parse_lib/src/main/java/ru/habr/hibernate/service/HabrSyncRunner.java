@@ -18,6 +18,10 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 
+
+/**
+ * Планировщик
+ */
 public class HabrSyncRunner {
     private final SessionFactory sessionFactory;
     private final HabrSyncService syncService;
