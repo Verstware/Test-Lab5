@@ -25,7 +25,7 @@ jobs:
       - name: Print JaCoCo coverage to console
         if: always()
         run: |
-          if [ -f target/site/jacoco/jacoco.csv ]; then
+          if [ -f parse_lib/target/site/jacoco/jacoco.csv ]; then
             awk -F',' '
             NR > 1 {
               inst_cov += $5; inst_tot += $4 + $5;
