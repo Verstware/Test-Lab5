@@ -1,0 +1,698 @@
+нояб. 29, 2026 8:17:57 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:17:57.608726816] Синхронизировано статей: 1
+нояб. 29, 2026 8:21:29 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:21:29.575254392] Синхронизировано статей: 1
+нояб. 29, 2026 8:26:29 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:26:29.639669485] Синхронизировано статей: 1
+нояб. 29, 2026 8:32:03 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+нояб. 29, 2026 8:32:04 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:32:04.002457066] Синхронизировано статей: 1
+нояб. 29, 2026 8:32:14 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:32:14.044421802] Синхронизировано статей: 1
+нояб. 29, 2026 8:32:24 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:32:24.060171538] Синхронизировано статей: 1
+нояб. 29, 2026 8:32:34 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:32:34.086624399] Синхронизировано статей: 1
+нояб. 29, 2026 8:42:35 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 8:43:04 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 8:44:06 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:44:06.304459812] Синхронизировано статей: 60
+нояб. 29, 2026 8:49:22 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 8:50:23 PM com.services.LoggerConfig info
+INFO: [2026-11-29T20:50:23.518338574] Синхронизировано статей: 60
+нояб. 29, 2026 8:59:02 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 8:59:06 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 8:59:35 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:00:37 PM com.services.LoggerConfig info
+INFO: [2026-11-29T21:00:37.454035944] Синхронизировано статей: 60
+нояб. 29, 2026 9:05:54 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:06:55 PM com.services.LoggerConfig info
+INFO: [2026-11-29T21:06:55.208140800] Синхронизировано статей: 60
+нояб. 29, 2026 9:12:14 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:13:14 PM com.services.LoggerConfig info
+INFO: [2026-11-29T21:13:14.489450863] Синхронизировано статей: 60
+нояб. 29, 2026 9:18:30 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:19:31 PM com.services.LoggerConfig info
+INFO: [2026-11-29T21:19:31.290211657] Синхронизировано статей: 60
+нояб. 29, 2026 9:24:49 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:25:49 PM com.services.LoggerConfig info
+INFO: [2026-11-29T21:25:49.758215367] Синхронизировано статей: 60
+нояб. 29, 2026 9:31:10 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:32:03 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 9:32:07 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 9:32:52 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 9:33:54 PM com.services.LoggerConfig info
+INFO: [2026-11-29T21:33:54.254888099] Синхронизировано статей: 60
+нояб. 29, 2026 9:33:55 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 29, 2026 9:34:46 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 9:34:50 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 9:35:08 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 29, 2026 9:43:26 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 9:43:29 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 9:59:26 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 9:59:30 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 10:00:27 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 10:04:55 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 10:04:59 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 10:05:31 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 10:06:33 PM com.services.LoggerConfig info
+INFO: [2026-11-29T22:06:33.763684799] Синхронизировано статей: 60
+нояб. 29, 2026 10:12:06 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 10:13:06 PM com.services.LoggerConfig info
+INFO: [2026-11-29T22:13:06.931232514] Синхронизировано статей: 60
+нояб. 29, 2026 10:14:37 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 29, 2026 11:53:32 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 29, 2026 11:53:36 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 29, 2026 11:54:33 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 29, 2026 11:55:34 PM com.services.LoggerConfig info
+INFO: [2026-11-29T23:55:34.770969283] Синхронизировано статей: 60
+нояб. 30, 2026 12:01:08 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:02:08 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:02:08.749172987] Синхронизировано статей: 60
+нояб. 30, 2026 12:03:57 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 12:10:39 AM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:10:42 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:11:36 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:12:38 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:12:38.333325143] Синхронизировано статей: 60
+нояб. 30, 2026 12:18:09 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:19:10 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:19:10.176101556] Синхронизировано статей: 60
+нояб. 30, 2026 12:21:10 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 12:23:43 AM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:23:47 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:24:19 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:25:21 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:25:21.544862456] Синхронизировано статей: 60
+нояб. 30, 2026 12:30:51 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:31:52 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:31:52.370075796] Синхронизировано статей: 60
+нояб. 30, 2026 12:35:09 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 12:35:20 AM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:35:24 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:35:57 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:36:59 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:36:59.685508700] Синхронизировано статей: 60
+нояб. 30, 2026 12:42:31 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:43:32 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:43:32.239745581] Синхронизировано статей: 60
+нояб. 30, 2026 12:49:02 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:50:03 AM com.services.LoggerConfig info
+INFO: [2026-11-30T00:50:03.081717724] Синхронизировано статей: 60
+нояб. 30, 2026 12:50:15 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 9:07:47 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 9:08:46 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:09:48 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:09:48.034992084] Синхронизировано статей: 60
+нояб. 30, 2026 9:10:11 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 9:10:23 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 9:10:56 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:11:57 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:11:57.769085629] Синхронизировано статей: 60
+нояб. 30, 2026 9:17:30 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:18:30 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:18:30.826255531] Синхронизировано статей: 60
+нояб. 30, 2026 9:21:10 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 9:21:18 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 9:21:51 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:22:53 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:22:53.849468816] Синхронизировано статей: 60
+нояб. 30, 2026 9:28:25 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:29:25 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:29:25.945593093] Синхронизировано статей: 60
+нояб. 30, 2026 9:34:57 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:35:58 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:35:58.115160704] Синхронизировано статей: 60
+нояб. 30, 2026 9:37:20 AM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 9:37:35 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 9:38:08 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:39:10 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:39:10.396797454] Синхронизировано статей: 60
+нояб. 30, 2026 9:44:42 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:47:53 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 9:48:27 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:49:29 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:49:29.337873832] Синхронизировано статей: 60
+нояб. 30, 2026 9:52:13 AM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 9:52:17 AM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 9:52:50 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 9:53:52 AM com.services.LoggerConfig info
+INFO: [2026-11-30T09:53:52.484942847] Синхронизировано статей: 60
+нояб. 30, 2026 9:59:25 AM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 10:00:26 AM com.services.LoggerConfig info
+INFO: [2026-11-30T10:00:26.135007957] Синхронизировано статей: 60
+нояб. 30, 2026 12:27:14 PM com.services.LoggerConfig info
+INFO: Используется БД: H2
+нояб. 30, 2026 12:27:14 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:27:14 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:28:12 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:29:13 PM com.services.LoggerConfig info
+INFO: [2026-11-30T12:29:13.820340134] Синхронизировано статей: 60
+нояб. 30, 2026 12:33:55 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 12:36:36 PM com.services.LoggerConfig info
+INFO: Используется БД: H2
+нояб. 30, 2026 12:36:36 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:36:36 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:37:10 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:37:11 PM com.services.LoggerConfig info
+INFO: [2026-11-30T12:37:11.813476515] Синхронизировано статей: 60
+нояб. 30, 2026 12:40:40 PM com.services.LoggerConfig info
+INFO: Используется БД: H2
+нояб. 30, 2026 12:40:40 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:40:40 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:40:54 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:40:55 PM com.services.LoggerConfig info
+INFO: [2026-11-30T12:40:55.472756169] Синхронизировано статей: 20
+нояб. 30, 2026 12:41:43 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 12:44:17 PM com.services.LoggerConfig info
+INFO: Используется БД: H2
+нояб. 30, 2026 12:44:17 PM com.services.LoggerConfig info
+INFO: H2 консоль доступна по адресу: http://localhost:8082
+нояб. 30, 2026 12:44:17 PM com.services.LoggerConfig info
+INFO: Используется парсер: RealHabrParser
+нояб. 30, 2026 12:44:28 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:44:29 PM com.services.LoggerConfig info
+INFO: [2026-11-30T12:44:29.679875931] Синхронизировано статей: 20
+нояб. 30, 2026 12:49:40 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:49:40 PM com.services.LoggerConfig info
+INFO: [2026-11-30T12:49:40.832061541] Синхронизировано статей: 20
+нояб. 30, 2026 12:54:52 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 12:54:52 PM com.services.LoggerConfig info
+INFO: [2026-11-30T12:54:52.729171839] Синхронизировано статей: 20
+нояб. 30, 2026 1:00:04 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:00:04 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:00:04.439964481] Синхронизировано статей: 20
+нояб. 30, 2026 1:05:16 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:05:16 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:05:16.243887174] Синхронизировано статей: 20
+нояб. 30, 2026 1:10:30 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:10:30 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:10:30.268853877] Синхронизировано статей: 20
+нояб. 30, 2026 1:15:42 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:15:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:15:42.294853706] Синхронизировано статей: 20
+нояб. 30, 2026 1:20:53 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:20:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:20:53.671907181] Синхронизировано статей: 20
+нояб. 30, 2026 1:26:04 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:26:04 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:26:04.469961802] Синхронизировано статей: 20
+нояб. 30, 2026 1:31:15 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:31:16 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:31:16.006359652] Синхронизировано статей: 20
+нояб. 30, 2026 1:36:28 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:36:28 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:36:28.226520523] Синхронизировано статей: 20
+нояб. 30, 2026 1:41:40 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:41:40 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:41:40.300466862] Синхронизировано статей: 20
+нояб. 30, 2026 1:46:50 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:46:50 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:46:50.367657837] Синхронизировано статей: 20
+нояб. 30, 2026 1:52:00 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+нояб. 30, 2026 1:52:00 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:52:00.110858136] Синхронизировано статей: 20
+нояб. 30, 2026 1:54:59 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...
+нояб. 30, 2026 1:55:14 PM com.services.LoggerConfig info
+INFO: Используется БД: HSQLDB
+нояб. 30, 2026 1:55:14 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+нояб. 30, 2026 1:55:15 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:15.548282957] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:20 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:20.611010455] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:25 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:25.647817120] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:30 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:30.684605608] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:35 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:35.715505918] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:40 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:40.743994927] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:45 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:45.768261591] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:50 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:50.791447267] Синхронизировано статей: 1
+нояб. 30, 2026 1:55:55 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:55:55.811499035] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:00 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:00.837531377] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:05 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:05.855070230] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:10 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:10.877510488] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:15 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:15.909574913] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:20 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:20.939216734] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:25 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:25.967615534] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:31 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:31.006668345] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:36 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:36.034620218] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:41 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:41.060976258] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:46 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:46.086945423] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:51 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:51.111421410] Синхронизировано статей: 1
+нояб. 30, 2026 1:56:56 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:56:56.139438804] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:01 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:01.171854583] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:06 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:06.196419790] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:11 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:11.222965153] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:16 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:16.239782026] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:21 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:21.270578430] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:26 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:26.291624834] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:31 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:31.319525978] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:36 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:36.354137799] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:41 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:41.373355714] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:46 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:46.405478212] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:51 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:51.433513939] Синхронизировано статей: 1
+нояб. 30, 2026 1:57:56 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:57:56.466500969] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:01 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:01.484057946] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:06 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:06.517188569] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:11 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:11.546697057] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:16 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:16.569744086] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:21 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:21.587320386] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:26 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:26.603855749] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:31 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:31.623395434] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:36 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:36.634657151] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:41 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:41.650606472] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:46 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:46.671852512] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:51 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:51.695998760] Синхронизировано статей: 1
+нояб. 30, 2026 1:58:56 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:58:56.717218862] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:01 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:01.732059277] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:06 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:06.751359848] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:11 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:11.771962763] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:16 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:16.794108073] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:21 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:21.809876144] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:26 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:26.830739059] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:31 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:31.850602026] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:36 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:36.867369732] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:41 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:41.883982283] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:46 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:46.898923062] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:51 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:51.922910352] Синхронизировано статей: 1
+нояб. 30, 2026 1:59:56 PM com.services.LoggerConfig info
+INFO: [2026-11-30T13:59:56.938451027] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:01 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:01.949515921] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:06 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:06.966878106] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:11 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:11.977548573] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:16 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:16.989735186] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:22 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:22.008703049] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:27 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:27.020583672] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:32 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:32.038761847] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:37 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:37.055729762] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:42.068274812] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:47 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:47.080795747] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:52 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:52.095085485] Синхронизировано статей: 1
+нояб. 30, 2026 2:00:57 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:00:57.112117671] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:02 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:02.126954960] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:07 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:07.136629802] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:12 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:12.159025842] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:17 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:17.180555788] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:22 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:22.208515734] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:27 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:27.228984430] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:32 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:32.245699376] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:37 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:37.265883801] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:42.279816612] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:47 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:47.291164422] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:52 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:52.303991504] Синхронизировано статей: 1
+нояб. 30, 2026 2:01:57 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:01:57.317652804] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:02 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:02.334948791] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:07 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:07.350520040] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:12 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:12.367673059] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:17 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:17.388708630] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:22 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:22.415521232] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:27 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:27.443182584] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:32 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:32.455796280] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:37 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:37.467679976] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:42.478462266] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:47 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:47.488808097] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:52 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:52.501095908] Синхронизировано статей: 1
+нояб. 30, 2026 2:02:57 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:02:57.517383145] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:02 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:02.532489862] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:07 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:07.547523767] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:12 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:12.562461890] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:17 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:17.574714232] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:22 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:22.584774542] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:27 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:27.596285530] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:32 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:32.607420163] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:37 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:37.617994380] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:42.635577503] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:47 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:47.646380158] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:52 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:52.663481770] Синхронизировано статей: 1
+нояб. 30, 2026 2:03:57 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:03:57.679919737] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:02 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:02.696674839] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:07 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:07.713848848] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:12 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:12.723785773] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:17 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:17.754768167] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:22 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:22.764355978] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:27 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:27.778066653] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:32 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:32.798851755] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:37 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:37.813130503] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:42.822841230] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:47 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:47.832024718] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:52 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:52.842740810] Синхронизировано статей: 1
+нояб. 30, 2026 2:04:57 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:04:57.853483777] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:02 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:02.869677733] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:07 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:07.885754554] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:12 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:12.898335490] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:17 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:17.918935331] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:22 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:22.933403507] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:27 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:27.942864286] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:32 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:32.952266367] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:37 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:37.961202824] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:42 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:42.982629228] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:48 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:48.002587716] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:53.028767245] Синхронизировано статей: 1
+нояб. 30, 2026 2:05:58 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:05:58.044655524] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:03 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:03.054593387] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:08 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:08.075070885] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:13 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:13.085274529] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:18 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:18.100771559] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:23 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:23.115096869] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:28 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:28.124416034] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:33 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:33.141015772] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:38 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:38.148556343] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:43 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:43.156974518] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:48 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:48.175472120] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:53.196341441] Синхронизировано статей: 1
+нояб. 30, 2026 2:06:58 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:06:58.208470449] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:03 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:03.217125500] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:08 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:08.230725446] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:13 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:13.239155496] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:18 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:18.250818723] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:23 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:23.262225179] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:28 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:28.272600959] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:33 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:33.296434967] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:38 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:38.308559809] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:43 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:43.325082099] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:48 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:48.341250170] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:53.350275064] Синхронизировано статей: 1
+нояб. 30, 2026 2:07:58 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:07:58.358173083] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:03 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:03.367543081] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:08 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:08.375311100] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:13 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:13.384585421] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:18 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:18.395608648] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:23 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:23.405340938] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:28 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:28.413615936] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:33 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:33.434250465] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:38 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:38.446469995] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:43 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:43.459863430] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:48 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:48.471109053] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:53.480012280] Синхронизировано статей: 1
+нояб. 30, 2026 2:08:58 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:08:58.495640039] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:03 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:03.507663943] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:08 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:08.517180296] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:13 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:13.525020815] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:18 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:18.538085813] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:23 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:23.545720238] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:28 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:28.556367319] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:33 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:33.580706640] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:38 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:38.587869503] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:43 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:43.601932938] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:48 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:48.611395176] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:53.630364393] Синхронизировано статей: 1
+нояб. 30, 2026 2:09:58 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:09:58.640664704] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:03 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:03.653469285] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:08 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:08.665635325] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:13 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:13.673032510] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:18 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:18.680919644] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:23 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:23.688418079] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:28 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:28.697252973] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:33 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:33.708965836] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:38 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:38.716131667] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:43 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:43.728244686] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:48 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:48.745490257] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:53 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:53.767603537] Синхронизировано статей: 1
+нояб. 30, 2026 2:10:58 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:10:58.780835774] Синхронизировано статей: 1
+нояб. 30, 2026 2:11:03 PM com.services.LoggerConfig info
+INFO: [2026-11-30T14:11:03.787886241] Синхронизировано статей: 1
+нояб. 30, 2026 2:11:06 PM com.services.LoggerConfig info
+INFO: Остановка приложения, закрытие соединений...

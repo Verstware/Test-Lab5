@@ -1,0 +1,45 @@
+name: CI Java Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '25'
+          cache: 'maven'
+
+      - name: Run tests and check coverage
+        run: mvn -B -DfailIfNoTests=true verify
+
+      - name: Print JaCoCo coverage to console
+        if: always()
+        run: |
+          if [ -f target/site/jacoco/jacoco.csv ]; then
+            awk -F',' '
+            NR > 1 {
+              inst_cov += $5; inst_tot += $4 + $5;
+              br_cov   += $7; br_tot   += $6 + $7;
+              line_cov += $9; line_tot += $8 + $9;
+              meth_cov += $13; meth_tot += $12 + $13;
+            }
+            END {
+              printf "=== JaCoCo Coverage ===\n";
+              printf "Instructions: %.2f%% (%d/%d)\n", (inst_tot ? 100*inst_cov/inst_tot : 0), inst_cov, inst_tot;
+              printf "Branches:     %.2f%% (%d/%d)\n", (br_tot   ? 100*br_cov/br_tot     : 0), br_cov, br_tot;
+              printf "Lines:        %.2f%% (%d/%d)\n", (line_tot ? 100*line_cov/line_tot : 0), line_cov, line_tot;
+              printf "Methods:      %.2f%% (%d/%d)\n", (meth_tot ? 100*meth_cov/meth_tot : 0), meth_cov, meth_tot;
+            }' target/site/jacoco/jacoco.csv
+          else
+            echo "jacoco.csv not found"
+          fi
