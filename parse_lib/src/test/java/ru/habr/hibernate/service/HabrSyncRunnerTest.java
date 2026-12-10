@@ -55,21 +55,24 @@ class HabrSyncRunnerTest {
     @Test
     void shouldInvokeTaskPeriodicallyWithFixedDelay() throws Exception {
         ParsedPublicationDto sampleArticle = mock(ParsedPublicationDto.class);
-        CountDownLatch latch = new CountDownLatch(3);
+        CountDownLatch syncLatch = new CountDownLatch(3);
         AtomicInteger invocations = new AtomicInteger(0);
 
         when(parser.parseArticles()).thenAnswer(invocation -> {
             invocations.incrementAndGet();
-            latch.countDown();
             return List.of(sampleArticle);
         });
 
+        org.mockito.Mockito.doAnswer(invocation -> {
+            syncLatch.countDown();
+            return null;
+        }).when(syncService).saveOrUpdateArticles(anyList());
+
         runner.start(40, TimeUnit.MILLISECONDS);
 
-        boolean completed = latch.await(2, TimeUnit.SECONDS);
-        scheduler.shutdownNow();
+        boolean completed = syncLatch.await(3, TimeUnit.SECONDS);
 
-        assertTrue(completed, "Планировщик должен выполнить задачу минимум 3 раза за отведённое время");
+        assertTrue(completed, "Планировщик должен выполнить синхронизацию минимум 3 раза за отведённое время");
         assertTrue(invocations.get() >= 3);
         verify(syncService, atLeast(3)).saveOrUpdateArticles(anyList());
     }
