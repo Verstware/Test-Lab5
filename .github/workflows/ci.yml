@@ -25,7 +25,8 @@ jobs:
       - name: Print JaCoCo coverage to console
         if: always()
         run: |
-          if [ -f parse_lib/target/site/jacoco/jacoco.csv ]; then
+          CSV="parse_lib/target/site/jacoco/jacoco.csv"
+          if [ -f "$CSV" ]; then
             awk -F',' '
             NR > 1 {
               inst_cov += $5; inst_tot += $4 + $5;
@@ -39,7 +40,8 @@ jobs:
               printf "Branches:     %.2f%% (%d/%d)\n", (br_tot   ? 100*br_cov/br_tot     : 0), br_cov, br_tot;
               printf "Lines:        %.2f%% (%d/%d)\n", (line_tot ? 100*line_cov/line_tot : 0), line_cov, line_tot;
               printf "Methods:      %.2f%% (%d/%d)\n", (meth_tot ? 100*meth_cov/meth_tot : 0), meth_cov, meth_tot;
-            }' target/site/jacoco/jacoco.csv
+            }' "$CSV"
           else
             echo "jacoco.csv not found"
+            find . -name "jacoco.csv" || true
           fi
