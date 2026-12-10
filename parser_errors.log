@@ -1254,3 +1254,9 @@ SEVERE: Ошибка при синхронизации статьи [https://hab
 SEVERE: Ошибка при синхронизации статьи [https://habr.com/ru/companies/getaclass/articles/1113840/]: could not execute statement [data exception: string data, right truncation ; size limit: 255 table: PUBLICATIONS column: PREVIEW_TEXT] [insert into publications (author_id,preview_text,published_at,reading_time,title,views_count,id) values (?,?,?,?,?,?,default)]
 дек. 10, 2026 3:48:48 PM com.services.LoggerConfig error
 SEVERE: Ошибка при синхронизации статьи [https://habr.com/ru/articles/1/]: DB error while saving publication
+дек. 10, 2026 6:33:55 PM com.services.LoggerConfig error
+SEVERE: Ошибка при синхронизации статьи [https://habr.com/articles/9999/]: not-null property references a null or transient value for entity ru.habr.hibernate.entity.Publication.title
+дек. 10, 2026 6:42:54 PM com.services.LoggerConfig error
+SEVERE: Ошибка при синхронизации статьи [https://habr.com/articles/9999/]: not-null property references a null or transient value for entity ru.habr.hibernate.entity.Publication.title
+дек. 10, 2026 6:44:48 PM com.services.LoggerConfig error
+SEVERE: Ошибка при синхронизации статьи [https://habr.com/articles/9999/]: not-null property references a null or transient value for entity ru.habr.hibernate.entity.Publication.title
