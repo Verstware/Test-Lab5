@@ -20,7 +20,7 @@ jobs:
           cache: 'maven'
 
       - name: Run tests and check coverage
-        run: mvn -B -DfailIfNoTests=true verify
+        run: mvn -B -f parse_lib/pom.xml -DfailIfNoTests=true verify
 
       - name: Print JaCoCo coverage to console
         if: always()
