@@ -738,3 +738,25 @@ INFO: Загрузка закончена
 INFO: Загрузка закончена
 дек. 11, 2026 12:34:28 PM com.services.LoggerConfig info
 INFO: Загрузка закончена
+дек. 11, 2026 1:39:42 PM com.services.LoggerConfig info
+INFO: Используется БД: HSQLDB
+дек. 11, 2026 1:50:34 PM com.services.LoggerConfig info
+INFO: Загрузка закончена
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: [2026-12-11T13:50:43.791315981] Новых данных не получено.
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: [2026-12-11T13:50:43.833761919] Синхронизировано статей: 1
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: [2026-12-11T13:50:43.854134263] Синхронизировано статей: 1
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: [2026-12-11T13:50:43.900386554] Синхронизировано статей: 1
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: [2026-12-11T13:50:43.941915200] Синхронизировано статей: 1
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: Используется парсер: MockHabrParser
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig info
+INFO: [2026-12-11T13:50:43.954666606] Новых данных не получено.

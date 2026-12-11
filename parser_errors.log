@@ -1262,3 +1262,11 @@ SEVERE: Ошибка при синхронизации статьи [https://hab
 SEVERE: Ошибка при синхронизации статьи [https://habr.com/articles/9999/]: not-null property references a null or transient value for entity ru.habr.hibernate.entity.Publication.title
 дек. 10, 2026 7:03:48 PM com.services.LoggerConfig error
 SEVERE: Ошибка во время выполнения задачи по расписанию: Временный сбой парсера/сети
+дек. 11, 2026 1:35:01 PM com.services.LoggerConfig error
+SEVERE: Ошибка при синхронизации статьи [https://habr.com/articles/9999/]: not-null property references a null or transient value for entity ru.habr.hibernate.entity.Publication.title
+дек. 11, 2026 1:50:42 PM com.services.LoggerConfig error
+SEVERE: Ошибка при синхронизации статьи [https://habr.com/articles/9999/]: not-null property references a null or transient value for entity ru.habr.hibernate.entity.Publication.title
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig error
+SEVERE: Ошибка при синхронизации статьи [https://habr.com/ru/articles/1/]: DB error while saving publication
+дек. 11, 2026 1:50:43 PM com.services.LoggerConfig error
+SEVERE: Ошибка во время выполнения задачи по расписанию: Временный сбой парсера/сети

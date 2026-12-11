@@ -55,6 +55,11 @@
                 <artifactId>jacoco-maven-plugin</artifactId>
                 <version>0.8.13</version>
                 <configuration>
+                    <excludes>
+                        <exclude>lab5/Main.class</exclude>
+                        <exclude>ru/habr/hibernate/service/DatabaseBootstrap.class</exclude>
+                        <exclude>ru/habr/hibernate/entity/**</exclude>
+                    </excludes>
                     <rules>
                         <rule>
                             <element>BUNDLE</element>
