@@ -26,6 +26,10 @@ public class HabrParser implements Parser<ParsedPublicationDto> {
         this.sectionName = sectionName;
     }*/
 
+    protected HtmlLoader createLoader(String targetUrl) {
+        return new HtmlLoader(targetUrl);
+    }
+
     private static final ParsedAuthorDto UNKNOWN_AUTHOR = new ParsedPublicationDto.ParsedAuthorDto(
         "unknown",
         "Неизвестен",
@@ -113,8 +117,8 @@ public class HabrParser implements Parser<ParsedPublicationDto> {
                 String hub = element2.select("span:first-child").text();
                 String hubUrl = element2.attr("href");
                 categories.add(new ParsedCategoryDto(
-                    hub,
-                    hubUrl
+                    hubUrl,
+                    hub
                 ));
             }
 
@@ -123,9 +127,8 @@ public class HabrParser implements Parser<ParsedPublicationDto> {
             String commsUrl = element.select("a.article-comments-counter-link").attr("abs:href");
 
             ArrayList<ParsedCommentDto> comments = new ArrayList<ParsedCommentDto>();
-            HtmlLoader loader = new HtmlLoader(commsUrl);
             try {
-                Document commPage = loader.GetSourceByPageId(0);
+                Document commPage = createLoader(commsUrl).GetSourceByPageId(0);
                 comments = ParseComments(commPage);
             } catch (Exception e) {
                 e.printStackTrace(); // лог
@@ -133,9 +136,8 @@ public class HabrParser implements Parser<ParsedPublicationDto> {
 
             ParsedAuthorDto author = UNKNOWN_AUTHOR;
             if (!authorUrl.isBlank()) {
-                loader = new HtmlLoader(authorUrl);
                 try {
-                    Document authorPage = loader.GetSourceByPageId(0);
+                    Document authorPage = createLoader(authorUrl).GetSourceByPageId(0);
                     author = ParseAuthor(authorPage);
                 } catch (Exception e) {
                     e.printStackTrace(); // лог

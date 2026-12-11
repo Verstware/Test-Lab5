@@ -10,6 +10,19 @@ import com.parser.habr.HabrSettings;
 import ru.habr.hibernate.dto.ParsedPublicationDto;
 
 public class RealHabrParser implements HabrParser {
+    protected com.parser.habr.HabrParser createHabrParser() {
+        return new com.parser.habr.HabrParser();
+    }
+
+    protected ParserWorker<ParsedPublicationDto> createParserWorker(
+            com.parser.habr.HabrParser habrParser,
+            HabrSettings settings
+    ) {
+        ParserWorker<ParsedPublicationDto> worker = new ParserWorker<>(habrParser);
+        worker.setParserSettings(settings);
+        return worker;
+    }
+
     @Override
     public List<ParsedPublicationDto> parseArticles() {
         try {
@@ -18,8 +31,8 @@ public class RealHabrParser implements HabrParser {
             
             System.out.println("Парсим статьи с хабра"); // лог
             
-            ParserWorker<ParsedPublicationDto> parser = new ParserWorker<>(new com.parser.habr.HabrParser());
-            parser.setParserSettings(new HabrSettings(start, end));
+            com.parser.habr.HabrParser habrParser = createHabrParser();
+            ParserWorker<ParsedPublicationDto> parser = createParserWorker(habrParser, new HabrSettings(start, end));
 
             parser.onCompletedAdd(new Completed());
             parser.onNewDataAdd(new NewData());
