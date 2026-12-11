@@ -3,7 +3,6 @@ package com.parser.habr;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
-import java.util.List;
 
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
@@ -11,7 +10,6 @@ import org.jsoup.select.Elements;
 
 import com.parser.Parser;
 import com.parser.loaders.HtmlLoader;
-import com.parser.loaders.ImageLoader;
 
 import ru.habr.hibernate.dto.ParsedPublicationDto;
 import ru.habr.hibernate.dto.ParsedPublicationDto.ParsedAuthorDto;

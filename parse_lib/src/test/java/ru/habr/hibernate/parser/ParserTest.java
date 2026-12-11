@@ -118,4 +118,23 @@ class ParserTest {
         assertTrue(firstComment.text().contains("Так и все мы… сидим, наблюдаем."));
         assertTrue(firstComment.text().contains("Сидим. Наблюдаем. Ждем!"));
     }
+
+    @Test
+    void mockParserIncrementsRunAndBuildsArticle() {
+        MockHabrParser mockParser = new MockHabrParser();
+
+        List<ParsedPublicationDto> firstRun = mockParser.parseArticles();
+        List<ParsedPublicationDto> secondRun = mockParser.parseArticles();
+
+        assertEquals(1, firstRun.size());
+        assertEquals("Тестовая статья #1", firstRun.get(0).title());
+        assertEquals(100, firstRun.get(0).viewsCount());
+        assertEquals(151, firstRun.get(0).author().followersCount());
+        assertEquals(2, firstRun.get(0).categories().size());
+        assertEquals(2, firstRun.get(0).comments().size());
+
+        assertEquals("Тестовая статья #2", secondRun.get(0).title());
+        assertEquals(200, secondRun.get(0).viewsCount());
+        assertEquals(152, secondRun.get(0).author().followersCount());
+    }
 }
